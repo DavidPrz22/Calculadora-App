@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="app.js"></script>
+   <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <main class="calculator-container">
+        <div class="calculator">
+            <div class="history">
+                <div>
+                    <i id="history-button-close" class="fa-solid fa-clock-rotate-left"></i>
+                </div>
+
+                <ul class="history-list">
+                    <li class="row">
+                        <button class="operation-history"></button>
+                        <span>=</span>
+                        <button class="answer-history"></button>
+                    </li>
+                </ul>
+            </div>
+            <div class="display">
+                <div class="record">
+                    <i id="history-button" class="fa-solid fa-clock-rotate-left"></i>
+                    <div class="last-operation"></div>
+                </div>
+                <div class="string">
+                    0
+                </div>
+            </div>
+            <div class="calculator-body">
+                <div class="calculator-button print parenthesis op">(</div>
+                <div class="calculator-button print parenthesis op">)</div>
+                <div class="calculator-button print op operation">^</div>
+                <div class="calculator-button deletion op">CE</div>
+                <div class="calculator-button print">7</div>
+                <div class="calculator-button print">8</div>
+                <div class="calculator-button print">9</div>
+                <div class="calculator-button print op operation ">÷</div>
+                <div class="calculator-button print">4</div>
+                <div class="calculator-button print">5</div>
+                <div class="calculator-button print">6</div>
+                <div class="calculator-button print op operation">x</div>
+                <div class="calculator-button print">1</div>
+                <div class="calculator-button print">2</div>
+                <div class="calculator-button print">3</div>
+                <div class="calculator-button print op operation">−</div>
+                <div class="calculator-button print">0</div>
+                <div class="calculator-button print">.</div>
+                <div class="calculator-button submit">=</div>
+                <div class="calculator-button print op operation">+</div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

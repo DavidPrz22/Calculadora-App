@@ -1,0 +1,196 @@
+*, *::after, *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+.calculator-container {
+    height: 100vh;
+    background-color: rgb(26, 26, 26);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.calculator {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 50%;
+    gap: 2rem;
+}
+
+.calculator .history {
+    position: absolute;
+    top: 5%;
+    left: -5%;
+    min-width: 50%;
+    display: none;
+    flex-direction: column;
+    background-color: rgb(26, 26, 26);
+    border: 1px solid #313335;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.calculator .history div {
+    width: 100%;
+    padding: 1rem;
+    border-bottom: 1px solid #313335;
+}
+
+.calculator .history div i {
+    cursor: pointer;
+    color: #8ab4f8;
+}
+
+.calculator .history .history-list {
+    display: flex;
+    padding: 1rem;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.calculator .history .history-list .row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.calculator .history .history-list .row span {
+    font-size: 1.2rem;
+}
+
+.calculator .history .history-list button {
+    background-color: transparent;
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-family: 'Afacad Flux', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    color: white;
+    border: 2px solid #313335;
+    cursor: pointer;
+    transition: border 200ms ease-in-out;
+}
+
+.calculator .history .history-list button:hover {
+    border-color: #8ab4f8;
+}
+
+.calculator .history.shown {
+    display: flex;
+}
+
+.calculator .display {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border: 1px solid #313335;
+    padding: 2rem;
+    gap: 20px;
+    border-radius: 10px;
+    font-family: 'Afacad Flux', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    box-shadow: 0px 1px 14px 0px rgba(0,0,0,0.75);
+}
+
+.calculator .display .record {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.calculator .display .record i {
+    cursor: pointer;
+}
+
+.calculator .display .string {
+    align-self: flex-end;
+    font-family: 'Afacad Flux', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+.display .record .last-operation {
+    position: relative;
+    transition: top 150ms ease-in-out,
+                right 150ms ease-in-out,
+                transform 150ms ease-in-out,
+                opacity 150ms ease-in-out;
+    top: 0;
+    right: 0;
+    opacity: 1;
+    transform: scale(1);
+}
+
+
+.display .record .last-operation.slide-in{
+    animation: 150ms linear 0s move-eye;
+}
+
+@keyframes move-eye {
+    from {
+        top: 2rem;
+        right: 1rem;
+        opacity: 0;
+        transform: scale(2);
+    }
+    to {
+        top: 0;
+        right: 0;
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.calculator-body {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.calculator-body .calculator-button {
+    background-color: #3c4043;
+    padding: 1rem;
+    border-radius: 5px;
+    text-align: center;
+    font-family: 'Afacad Flux', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.calculator-body .op {
+    background-color: #5f6368;
+}
+
+.calculator-body .submit {
+    background-color: #8ab4f8;
+    color: black;
+}
+
+.calculator-body .operation,
+.calculator-body .submit {
+    padding: 0;
+    font-size: 3rem;
+}
+
+.calculator-body .submit:hover {
+    background-color: #b5d1ff;
+}
+
+.calculator-body .op:hover {
+    background-color: #7b7c7e;
+}
+
+.calculator-body .calculator-button:not(.submit, .op):hover {
+    background-color: #50565a;
+}
